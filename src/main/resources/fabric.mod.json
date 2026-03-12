@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "ronny-coleman-1",
+	"version": "${version}",
+	"name": "ronny-coleman-1",
+	"description": "Insert mod description",
+	"authors": [
+		"GGGblueberries"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/ronny-coleman-1/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"example1.Ronnycoleman1"
+		],
+		"fabric-datagen": [
+			"example1.Ronnycoleman1DataGenerator"
+		],
+		"client": [
+			"example1.RonnyClient"
+		]
+	},
+	"mixins": [
+		"ronny-coleman-1.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
